@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Mriganka Mondal — Build Fast. Fail Closed. Backend Distributed Systems and Applied AI Engineer">
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#2c2d28" />
+    </pattern>
+    <clipPath id="clip-upper">
+      <rect x="0" y="0" width="1200" height="196" />
+    </clipPath>
+    <clipPath id="clip-lower">
+      <rect x="0" y="196" width="1200" height="124" />
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .hero-word { font-size: 92px; font-weight: 800; letter-spacing: -3.5px; text-anchor: middle; }
+      .pulse { stroke-dasharray: 8 24; animation: flow 2.4s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -32; } }
+      @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+    </style>
+  </defs>
+
+  <!-- Upper Matte Charcoal Field -->
+  <rect x="0" y="0" width="1200" height="196" fill="#131311" />
+  <rect x="0" y="0" width="1200" height="196" fill="url(#dots)" />
+
+  <!-- Lower Electric Lemon Field -->
+  <rect x="0" y="196" width="1200" height="124" fill="#e6f438" />
+
+  <!-- Outer Crisp Architectural Frame -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" fill="none" stroke="#2c2d28" stroke-width="1.5" />
+
+  <!-- Top Identity Strip -->
+  <text x="36" y="42" class="sans" font-size="16" font-weight="700" fill="#f0efe9" letter-spacing="-0.3">Mriganka Mondal</text>
+  <text x="190" y="42" class="mono" font-size="11.5" fill="#9e9d95" letter-spacing="0.8">BACKEND DISTRIBUTED SYSTEMS &amp; APPLIED AI</text>
+
+  <!-- Top-Right Live Portfolio CTA Pill -->
+  <rect x="960" y="20" width="204" height="32" fill="#e6f438" />
+  <text x="1062" y="40" class="mono" font-size="11.5" font-weight="700" fill="#131311" text-anchor="middle" letter-spacing="0.4">clawdbuilder.github.io ↗</text>
+
+  <!-- Monumental Waterline Headline: Upper Solid Off-White -->
+  <g clip-path="url(#clip-upper)">
+    <text x="600" y="142" class="sans hero-word" fill="#f0efe9">BUILD FAST.</text>
+    <text x="600" y="220" class="sans hero-word" fill="#f0efe9">FAIL CLOSED.</text>
+  </g>
+
+  <!-- Monumental Waterline Headline: Lower Hollow Blueprint Outline -->
+  <g clip-path="url(#clip-lower)">
+    <text x="600" y="142" class="sans hero-word" fill="none" stroke="#131311" stroke-width="2.2">BUILD FAST.</text>
+    <text x="600" y="220" class="sans hero-word" fill="none" stroke="#131311" stroke-width="2.2">FAIL CLOSED.</text>
+  </g>
+
+  <!-- Razor-Sharp Waterline Seam + Subtle Animated Flow -->
+  <line x1="0" y1="196" x2="1200" y2="196" stroke="#131311" stroke-width="2" />
+  <line x1="0" y1="196" x2="1200" y2="196" stroke="#f0efe9" stroke-width="1" stroke-opacity="0.35" class="pulse" />
+
+  <!-- Waterline Micro Coordinates -->
+  <text x="36" y="250" class="mono" font-size="11" font-weight="700" fill="#131311" opacity="0.78" letter-spacing="1.2">POLICY FLOOR · FAIL CLOSED</text>
+  <text x="1164" y="250" class="mono" font-size="11" font-weight="700" fill="#131311" opacity="0.78" text-anchor="end" letter-spacing="1.2">OPEN SOURCE · JIG ECOSYSTEM</text>
+
+  <!-- Bottom Role Summary Line -->
+  <text x="36" y="294" class="sans" font-size="15.5" font-weight="600" fill="#131311">Backend distributed systems &amp; applied AI — building zero-trust governance and MCP infrastructure for coding agents</text>
+  <text x="1164" y="294" class="mono" font-size="11.5" font-weight="600" fill="#131311" text-anchor="end">Kolkata, India · Relocation &amp; Remote</text>
+</svg>

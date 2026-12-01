@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Jig Ecosystem Architecture: AI coding agents route through Jig's fail-closed policy floor, OS sandbox, and SHA-256 diff gate to governed connectors and OpenTelemetry audit logs">
+  <defs>
+    <pattern id="jdots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.95" fill="#2a2b26" />
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .p-base { fill: none; stroke: #474841; stroke-width: 1.5; }
+      .p-flow { fill: none; stroke: #e6f438; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 5 17; animation: flow 1.7s linear infinite; }
+      .p-allow { fill: none; stroke: #8fe3a8; stroke-width: 1.6; stroke-linecap: round; stroke-dasharray: 5 17; animation: flow 1.9s linear infinite; }
+      .p-deny { fill: none; stroke: #f49c92; stroke-width: 1.5; stroke-dasharray: 4 4; }
+      .halo { fill: none; stroke: #e6f438; stroke-opacity: 0.28; stroke-width: 1.2; animation: breathe 2.8s ease-in-out infinite; }
+      @keyframes flow { to { stroke-dashoffset: -22; } }
+      @keyframes breathe { 50% { stroke-opacity: 0.72; } }
+      @media (prefers-reduced-motion: reduce) { .p-flow, .p-allow, .halo { animation: none; } }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0" y="0" width="1200" height="330" fill="#131311" />
+  <rect x="1" y="1" width="1198" height="248" fill="url(#jdots)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="328.5" fill="none" stroke="#2c2d28" stroke-width="1.5" />
+
+  <!-- Top Heading Strip -->
+  <text x="28" y="34" class="sans" font-size="18" font-weight="700" fill="#f0efe9" letter-spacing="-0.4">How every tool call runs through <tspan fill="#e6f438">Jig.</tspan></text>
+  <text x="1172" y="34" class="mono" font-size="11" fill="#9e9d95" text-anchor="end">LIVE POLICY SIMULATOR AT CLAWDBUILDER.GITHUB.IO/WORK/JIG</text>
+
+  <!-- ==================== LEFT: AI CODING AGENTS ==================== -->
+  <text x="28" y="64" class="mono" font-size="10" font-weight="700" fill="#9e9d95" letter-spacing="1">PLUGGABLE AGENTS</text>
+
+  <!-- Agent 1: Claude Code -->
+  <path class="p-base" d="M236 96 C 310 96, 326 142, 404 142" />
+  <path class="p-flow" d="M236 96 C 310 96, 326 142, 404 142" />
+  <rect x="28" y="76" width="208" height="40" fill="#1b1b18" stroke="#3c3d37" stroke-width="1.2" />
+  <text x="44" y="100" class="mono" font-size="12" font-weight="700" fill="#f0efe9">Claude Code</text>
+  <text x="220" y="100" class="mono" font-size="10" fill="#9e9d95" text-anchor="end">adapter</text>
+
+  <!-- Agent 2: MCP Client -->
+  <path class="p-base" d="M236 148 H404" />
+  <path class="p-flow" d="M236 148 H404" style="animation-delay:-0.5s" />
+  <rect x="28" y="128" width="208" height="40" fill="#1b1b18" stroke="#3c3d37" stroke-width="1.2" />
+  <text x="44" y="152" class="mono" font-size="12" font-weight="700" fill="#f0efe9">MCP Client</text>
+  <text x="220" y="152" class="mono" font-size="10" fill="#9e9d95" text-anchor="end">gateway</text>
+
+  <!-- Agent 3: Custom Adapter -->
+  <path class="p-base" d="M236 200 C 310 200, 326 154, 404 154" />
+  <path class="p-flow" d="M236 200 C 310 200, 326 154, 404 154" style="animation-delay:-1s" />
+  <rect x="28" y="180" width="208" height="40" fill="#1b1b18" stroke="#3c3d37" stroke-width="1.2" />
+  <text x="44" y="204" class="mono" font-size="12" font-weight="700" fill="#f0efe9">Custom Adapter</text>
+  <text x="220" y="204" class="mono" font-size="10" fill="#9e9d95" text-anchor="end">hooks</text>
+
+  <!-- Arrowhead into Center Hub -->
+  <polygon points="399,143 408,148 399,153" fill="#e6f438" />
+
+  <!-- ==================== CENTER: JIG POLICY FLOOR HUB ==================== -->
+  <rect x="402" y="58" width="388" height="176" class="halo" />
+  <rect x="408" y="64" width="376" height="164" fill="#1d1e15" stroke="#e6f438" stroke-width="1.6" />
+
+  <!-- Hub Header Bar -->
+  <rect x="408" y="64" width="376" height="32" fill="#e6f438" />
+  <text x="424" y="84" class="mono" font-size="12" font-weight="800" fill="#131311" letter-spacing="0.6">JIG POLICY FLOOR · MCP GATEWAY</text>
+  <text x="768" y="84" class="mono" font-size="10.5" font-weight="700" fill="#131311" text-anchor="end">jig-next</text>
+
+  <!-- 2x2 Security Invariant Cards Inside Hub -->
+  <rect x="422" y="108" width="168" height="48" fill="#151512" stroke="#38392c" />
+  <text x="434" y="126" class="mono" font-size="10.5" font-weight="700" fill="#e6f438">FAIL-CLOSED FLOOR</text>
+  <text x="434" y="143" class="sans" font-size="11" fill="#b7b6ae">Prod writes &amp; creds denied</text>
+
+  <rect x="602" y="108" width="168" height="48" fill="#151512" stroke="#38392c" />
+  <text x="614" y="126" class="mono" font-size="10.5" font-weight="700" fill="#e6f438">OS SANDBOX + REFS</text>
+  <text x="614" y="143" class="sans" font-size="11" fill="#b7b6ae">Secrets stay out of context</text>
+
+  <rect x="422" y="166" width="168" height="48" fill="#151512" stroke="#38392c" />
+  <text x="434" y="184" class="mono" font-size="10.5" font-weight="700" fill="#f0efe9">SHA-256 DIFF GATE</text>
+  <text x="434" y="201" class="sans" font-size="11" fill="#b7b6ae">Signed browser approvals</text>
+
+  <rect x="602" y="166" width="168" height="48" fill="#151512" stroke="#38392c" />
+  <text x="614" y="184" class="mono" font-size="10.5" font-weight="700" fill="#f0efe9">PII MASK + TEST HOLD</text>
+  <text x="614" y="201" class="sans" font-size="11" fill="#b7b6ae">Commit-pinned push gates</text>
+
+  <!-- ==================== RIGHT: GOVERNED TARGETS ==================== -->
+  <text x="916" y="64" class="mono" font-size="10" font-weight="700" fill="#9e9d95" letter-spacing="1">GOVERNED OUTCOMES</text>
+
+  <!-- ALLOW -> Read Connectors -->
+  <path class="p-base" d="M784 128 C 848 128, 852 94, 916 94" />
+  <path class="p-allow" d="M784 128 C 848 128, 852 94, 916 94" />
+  <rect x="916" y="74" width="256" height="40" fill="#16231a" stroke="#3f734f" stroke-width="1.2" />
+  <rect x="926" y="84" width="54" height="20" fill="#1b2f21" stroke="#4f9464" />
+  <text x="953" y="97.5" class="mono" font-size="9.5" font-weight="700" fill="#8fe3a8" text-anchor="middle">ALLOW</text>
+  <text x="990" y="98" class="mono" font-size="11" fill="#e6edf3">Logs · Jira · Read APIs</text>
+
+  <!-- ASK -> Signed Diff / PRs -->
+  <path class="p-base" d="M784 148 H916" />
+  <path class="p-flow" d="M784 148 H916" />
+  <rect x="916" y="128" width="256" height="40" fill="#232012" stroke="#857a29" stroke-width="1.2" />
+  <rect x="926" y="138" width="54" height="20" fill="#322c14" stroke="#b3a334" />
+  <text x="953" y="151.5" class="mono" font-size="9.5" font-weight="700" fill="#e6f438" text-anchor="middle">ASK</text>
+  <text x="990" y="152" class="mono" font-size="11" fill="#e6edf3">GitHub/GitLab PR · Push</text>
+
+  <!-- DENY -> Prod Writes / Creds -->
+  <path class="p-deny" d="M784 168 C 848 168, 852 202, 916 202" />
+  <rect x="916" y="182" width="256" height="40" fill="#241513" stroke="#85423b" stroke-width="1.2" />
+  <rect x="926" y="192" width="54" height="20" fill="#351c19" stroke="#a8554c" />
+  <text x="953" y="205.5" class="mono" font-size="9.5" font-weight="700" fill="#f49c92" text-anchor="middle">DENY</text>
+  <text x="990" y="206" class="mono" font-size="11" fill="#e6edf3">Prod Writes · ~/.aws/*</text>
+
+  <!-- ==================== BOTTOM ECOSYSTEM STRIP ==================== -->
+  <line x1="0" y1="250" x2="1200" y2="250" stroke="#2c2d28" stroke-width="1.2" />
+  <rect x="1" y="251" width="1198" height="78" fill="#181816" />
+
+  <!-- Companion 1: jig lens -->
+  <rect x="28" y="266" width="364" height="48" fill="#131311" stroke="#2c2d28" />
+  <text x="44" y="286" class="mono" font-size="11" font-weight="700" fill="#e6f438">jig lens · OpenTelemetry Audit</text>
+  <text x="44" y="304" class="sans" font-size="11.5" fill="#9e9d95">Redacted decision trails without exposing payloads</text>
+
+  <!-- Companion 2: jig-bedrock -->
+  <rect x="418" y="266" width="364" height="48" fill="#131311" stroke="#2c2d28" />
+  <text x="434" y="286" class="mono" font-size="11" font-weight="700" fill="#f0efe9">jig-bedrock · AWS Bedrock Layer</text>
+  <text x="434" y="304" class="sans" font-size="11.5" fill="#9e9d95">Cache-friendly routing, SSO recovery &amp; budget telemetry</text>
+
+  <!-- Companion 3: jig-herdr -->
+  <rect x="808" y="266" width="364" height="48" fill="#131311" stroke="#2c2d28" />
+  <text x="824" y="286" class="mono" font-size="11" font-weight="700" fill="#f0efe9">jig-herdr · Read-Only Workbench</text>
+  <text x="824" y="304" class="sans" font-size="11.5" fill="#9e9d95">Worktrees, diffs, PRs &amp; CI separated from approval authority</text>
+</svg>
