@@ -5,6 +5,7 @@
 4 years building and operating resilient **Java/Spring Boot** microservices for **Vonage's** global telecom billing and provisioning platform — and building **zero-trust governance and MCP infrastructure** so engineering teams can ship faster with AI coding agents.
 
 <p>
+  <a href="https://clawdbuilder.github.io"><img src="https://img.shields.io/badge/Portfolio-clawdbuilder.github.io-1F3A5F?style=flat-square" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/dev-mriganka"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mrigankamondal10@gmail.com"><img src="https://img.shields.io/badge/Email-1F3A5F?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/ClawdBuilder/jig-next"><img src="https://img.shields.io/badge/Flagship_OSS-Jig_MCP_Gateway-181717?style=flat-square&logo=github&logoColor=white" alt="Jig MCP Gateway" /></a>
