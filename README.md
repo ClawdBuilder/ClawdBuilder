@@ -16,13 +16,13 @@
 
 <p align="center">
   <a href="https://clawdbuilder.github.io/work/jig/">
-    <img src="./assets/jig-architecture.svg" alt="How every tool call runs through Jig: Pluggable Agents -> Jig Policy Floor & MCP Gateway -> ALLOW / ASK / DENY + jig lens, jig-bedrock, jig-herdr" width="100%" />
+    <img src="./assets/jig-architecture.svg" alt="How every tool call runs through Jig: Pluggable Agents -> Jig Policy Floor & MCP Gateway -> ALLOW / ASK / DENY + jig lens, jig-bedrock, muster" width="100%" />
   </a>
 </p>
 
 <br />
 
-### Flagship Open Source — The Jig Ecosystem
+### Flagship Open Source — Fail-Closed Engineering Tools
 
 > *"A coding agent with raw shell access and production credentials is an outage waiting to happen. Safety has to live beneath the model, not inside a prompt."*
 
@@ -30,7 +30,7 @@
 | :--- | :--- | :--- | :--- |
 | **[jig-next](https://github.com/ClawdBuilder/jig-next)** | Agent-agnostic **policy engine, OS sandbox, and MCP gateway** — fail-closed safety floor, SHA-256-fingerprinted diff approvals, secrets by reference, PII masking, commit-pinned push/PR gates, and OpenTelemetry audit export (`jig lens`). | `TypeScript` · `Node.js` · `MCP` · `OTel` | **[Try Policy Gate ↗](https://clawdbuilder.github.io/work/jig/)** |
 | **[jig-bedrock](https://github.com/ClawdBuilder/jig-bedrock)** | AWS Bedrock provider layer with tagged inference-profile discovery, cache-friendly routing, SSO recovery, and live session budget telemetry. | `TypeScript` · `AWS Bedrock` · `Claude` | **[Cache Replay Study ↗](https://clawdbuilder.github.io/work/bedrock-agent/)** |
-| **[jig-herdr](https://github.com/ClawdBuilder/jig-herdr)** | Read-only workbench panels for agent worktrees, diffs, PRs, and CI status — strictly separated from approval authority. | `JavaScript` · `DevTools` | **[Jig Case Study ↗](https://clawdbuilder.github.io/work/jig/)** |
+| **[muster](https://github.com/ClawdBuilder/muster)** | Single-binary **Rust CLI & Ratatui TUI** (Windows, Linux, WSL) that inventories PATH tools across 7 package managers, safely updates or adopts binaries, and never executes unidentified files. | `Rust` · `Ratatui` · `CLI/TUI` · `SHA-256` | **[Try Roll Call ↗](https://clawdbuilder.github.io/work/muster/)** |
 
 <br />
 
@@ -41,6 +41,7 @@
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />

@@ -119,8 +119,8 @@
   <text x="434" y="286" class="mono" font-size="11" font-weight="700" fill="#f0efe9">jig-bedrock · AWS Bedrock Layer</text>
   <text x="434" y="304" class="sans" font-size="11.5" fill="#9e9d95">Cache-friendly routing, SSO recovery &amp; budget telemetry</text>
 
-  <!-- Companion 3: jig-herdr -->
+  <!-- Companion 3: muster -->
   <rect x="808" y="266" width="364" height="48" fill="#131311" stroke="#2c2d28" />
-  <text x="824" y="286" class="mono" font-size="11" font-weight="700" fill="#f0efe9">jig-herdr · Read-Only Workbench</text>
-  <text x="824" y="304" class="sans" font-size="11.5" fill="#9e9d95">Worktrees, diffs, PRs &amp; CI separated from approval authority</text>
+  <text x="824" y="286" class="mono" font-size="11" font-weight="700" fill="#f0efe9">muster · Fail-Closed PATH Roll Call</text>
+  <text x="824" y="304" class="sans" font-size="11.5" fill="#9e9d95">Single-binary Rust CLI &amp; TUI auditing 7 managers (0 untrusted execs)</text>
 </svg>
